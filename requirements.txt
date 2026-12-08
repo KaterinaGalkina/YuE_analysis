@@ -1,0 +1,7 @@
+torch
+transformers
+musdb
+scipy
+numpy
+matplotlib
+jupyter

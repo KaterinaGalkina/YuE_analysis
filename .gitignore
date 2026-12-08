@@ -1,0 +1,8 @@
+# Python environment (everyone creates their own)
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
