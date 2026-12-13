@@ -52,3 +52,17 @@ Built from [MUSDB18](https://sigsep.github.io/datasets/musdb.html)
   the notebook compares runs at their best validation point.
 - If PyTorch complains about an operation not supported on `mps`, start Jupyter with
   `PYTORCH_ENABLE_MPS_FALLBACK=1 jupyter notebook`.
+
+## Version 2 (`analysis_v2.ipynb`)
+
+A corrected and extended version of the experiment, on the same data:
+
+- separate train / validation / test songs (104 / 20 / 20), numbers reported on test
+- losses reported per token **and** per frame of audio
+- stricter "sung" label (-30 dB) and the effect of the easy silent-vocal tokens
+- two controls: NTP with the same number of tokens as Dual-NTP (4 s), and Dual-NTP with the reversed order (`a v a v ...`)
+- generation from real prompts, with two audio metrics: FAD (EnCodec embeddings) and VAR (vocal-to-accompaniment ratio)
+- listening samples in `results_v2/samples/`
+
+Saved runs and checkpoints are in `results_v2/`, so the notebook redraws everything without retraining.
+`report_figures/` contains the figures used in the report.
